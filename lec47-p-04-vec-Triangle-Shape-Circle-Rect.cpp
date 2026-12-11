@@ -78,7 +78,8 @@ int main () {
     const Rectangle r(2.0, 3.0);
     const Triangle t(4.0, 2.5);
     const Shape* shape = &r;
-    const std::vector<const Shape*> shapes = {&c, &r, &t};
+    const std::vector<const Shape*> shapes
+        = {&t, &c, &r};
     for (const Shape* shape: shapes) {
         std::cout << shape -> area() << '\n';
     }

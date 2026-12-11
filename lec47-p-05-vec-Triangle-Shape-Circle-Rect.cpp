@@ -18,26 +18,6 @@ class Shape {
 };
 
 // subclass
-class Circle: public Shape // inherit Shape as public
-{
-    public:
-    double radius_m = 0.0;
-
-    explicit Circle(const double in_radius_m)
-        :
-        radius_m(in_radius_m)
-    {}
-    // will replace parent's method
-    double area() const {
-        return (pi * radius_m * radius_m);
-    }
-
-    void describe() const {
-        std::cout << 'C';
-        Shape::describe();
-    }
-};
-
 class Rectangle : public Shape {
     public:
     double width_m = 0.0;

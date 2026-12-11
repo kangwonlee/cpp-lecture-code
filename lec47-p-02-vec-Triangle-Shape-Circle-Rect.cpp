@@ -18,26 +18,6 @@ class Shape {
 };
 
 // subclass
-class Circle: public Shape // inherit Shape as public
-{
-    public:
-    double radius_m = 0.0;
-
-    explicit Circle(const double in_radius_m)
-        :
-        radius_m(in_radius_m)
-    {}
-    // will replace parent's method
-    double area() const {
-        return (pi * radius_m * radius_m);
-    }
-
-    void describe() const {
-        std::cout << 'C';
-        Shape::describe();
-    }
-};
-
 class Rectangle : public Shape {
     public:
     double width_m = 0.0;
@@ -55,28 +35,9 @@ class Rectangle : public Shape {
     }
 };
 
-class Triangle: public Shape {
-    public:
-
-    double base_m = 0.0;
-    double height_m = 0.0;
-
-    Triangle (
-        const double in_base_m,
-        const double in_height_m
-        ):
-        base_m(in_base_m),
-        height_m(in_height_m)
-    {}
-    double area() const {
-        return (0.5 * base_m * height_m);
-    }
-};
-
 int main () {
     const Rectangle r(3.0, 2.0);
     const Shape* shape = &r;
-    const Triangle t(6.0, 3.0);
     std::cout << r.area() << ' ' << shape->area() << '\n';
     return (0);
 }
