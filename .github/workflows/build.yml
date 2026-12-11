@@ -1,0 +1,14 @@
+name: build (Linux g++)
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Compile every .cpp
+        run: ci/compile-all.sh

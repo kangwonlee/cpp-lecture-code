@@ -1,0 +1,11 @@
+# Files that are EXPECTED not to compile (one per line, exact name).
+# They show a compiler error on purpose in class, or were saved mid-way.
+# ci/compile-all.sh checks every other .cpp compiles, and that these do not.
+lec34-p-06-Point.cpp
+lec34-p-06.cpp
+lec42-05-Vec2D-wrong-ref.cpp
+lec42-05-Vector2D-wrong.cpp
+lec45-04-Animal-Dog-age-protected.cpp
+lec45-04-Animal-Dog-protected.cpp
+lec46-02-Animal-Dog-age-protected.cpp
+lec46-03-Animal-Dog.cpp
