@@ -1,0 +1,7 @@
+{
+    // Folder that holds g++.exe and gdb.exe on Windows.
+    // tasks.json and launch.json read it as ${config:cppLecture.mingwBin};
+    // change only this line if MSYS2 is installed somewhere else.
+    // (VS Code may mark the key "Unknown Configuration Setting"; that is harmless.)
+    "cppLecture.mingwBin": "C:\\msys64\\ucrt64\\bin"
+}

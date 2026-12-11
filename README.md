@@ -17,6 +17,9 @@ C++ 프로그래밍 입문 수업 시간에 함께 작성한 예제 코드입니
 
 **실습실 Windows + VS Code:** 파일을 열고 `Ctrl+Shift+B` 를 누르면
 `.vscode/tasks.json` 의 작업이 MSYS2 `g++` 로 그 파일을 빌드합니다.
+`F5` 를 누르면 먼저 빌드하고 `gdb` 로 디버깅을 시작합니다 (`cin` 입력은 새로 열리는 콘솔 창에서 합니다).
+MSYS2 를 `C:\msys64` 가 아닌 곳에 설치했다면 `.vscode/settings.json` 의 `cppLecture.mingwBin` 한 줄만 고치면 됩니다.
+macOS 와 Linux 에서는 `PATH` 에 있는 `g++` 를 쓰고, 디버거는 macOS 가 `lldb`, Linux 가 `gdb` 입니다.
 
 **명령줄 (Windows, macOS, Linux):**
 
