@@ -1,0 +1,5 @@
+// lec19-slides.md 장면 06: 슬라이드 코드 (조각일 수 있음)
+int    maxOf(const int a, const int b)
+double maxOf(const double a, const double b)
+maxOf(3, 7)
+maxOf(2.5, 1.5)

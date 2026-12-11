@@ -1,0 +1,3 @@
+// lec30-slides.md 장면 11: 슬라이드 코드 (조각일 수 있음)
+[   ]
+int* arr = new int[count];   delete[] arr;
