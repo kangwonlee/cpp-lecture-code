@@ -1,23 +1,24 @@
 #include <iostream>
 
+// superclass
 class Animal {
-    public:
+public:
     void eat() const {
-        std::cout << "³È³È\n";
+        std::cout << "eat eat\n";
     }
 };
 
-// Animal À» »ó¼ÓÇÏ¿© Dog ¸¦ ¸¸µê
+// subclass
 class Dog : public Animal {
     public:
     void bark() const {
-        std::cout << "¸Û¸Û\n";
+        std::cout << "Wow Wow\n";
     }
 };
 
-int main () {
+int main() {
     const Dog d;
-    d.eat(); // Animal ÀÇ eat()
-    d.bark(); // Dog ÀÇ bark()
+    d.eat();
+    d.bark();
     return (0);
 }

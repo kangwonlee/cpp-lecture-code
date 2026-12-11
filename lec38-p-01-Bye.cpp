@@ -3,13 +3,14 @@
 class Bye {
 public:
     // destructor method
-    ~Bye() {
+    ~Bye(){
         std::cout << "D";
     }
-};
 
-int main () {
+};  // end of class Logger
+
+int main() {
     const Bye b;
     std::cout << "M";
-    return (0);
+    return(0);
 }

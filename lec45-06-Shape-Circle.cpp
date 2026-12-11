@@ -1,25 +1,30 @@
+#define _USE_MATH_DEFINES
 #include <iostream>
 #include <math.h>
 
 const double pi = M_PI;
 
-// 베이스 클래스
+// base class
 class Shape {
     public:
     void describe() const {
-        std::cout << "도형입니다\n";
+        std::cout << "It's a Shape\n";
     }
 };
 
-// Shape 을 상속하여 Circle 를 만듦
-class Circle : public Shape {
+// subclass
+class Circle: public Shape // inherit Shape as public
+{
     public:
     double radius_m = 0.0;
-    explicit Circle(
-        const double in_radius_m
-    ):radius_m(in_radius_m) {}
+
+    explicit Circle(const double in_radius_m)
+        :
+        radius_m(in_radius_m)
+    {}
+
     double area() const {
-        return(pi * radius_m * radius_m);
+        return (pi * radius_m * radius_m);
     }
 };
 

@@ -1,10 +1,13 @@
 #include <iostream>
 
+// superclass
 class Counter {
-    protected: int n = 0;
+protected:
+    int n = 0;
 };
 
-class Clicker: public Counter {
+// subclass
+class Clicker : public Counter {
     public:
     void click() {
         n++;
@@ -12,9 +15,9 @@ class Clicker: public Counter {
     }
 };
 
-int main () {
+int main() {
     Clicker k;
     k.click();
     k.click();
-    return(0);
+    return (0);
 }

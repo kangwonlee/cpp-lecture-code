@@ -2,27 +2,27 @@
 
 class Point {
 public:
-    int x = 0;
-    int y = 0;
+    double x = 0.0; // ¸ðµç º¯¼ö ÃÊ±âÈ­
+    double y = 0.0;
 
-    // constructor method
     Point() {}
     Point(
-        const int in_x,
-        const int in_y):
-        x(in_x),    // member ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ constructor
+        const double in_x,
+        const double in_y) :
+        x(in_x),    
         y(in_y)
-    {}          // ï¿½Ô¼ï¿½ï¿½ï¿½ ï¿½ï¿½Ã¼ï¿½ï¿½ ï¿½ï¿½ï¿? ï¿½ï¿½ï¿½ï¿½
+    {}
+
     void print() const {
         std::cout << x << ", "
             << y << '\n';
     }
-};
+};  // end of class Point
 
-int main () {
+int main() {
     Point pts[3];
     pts[0].x = 1.0;
     pts[0].print();
     pts[1].print();
     return (0);
-}
+}   // end of function main()
