@@ -60,7 +60,8 @@ int main () {
     const Rectangle r(2.0, 3.0);
     std::cout << c.area() << ' ' << r.area() << '\n';
     // see the following
-    const std::vector<const Shape*> shapes = {&c, &r};
+    const std::vector<const Shape*> shapes 
+        = {&c, &r};
     for (const Shape* shape: shapes) {
         std::cout << shape -> area() << '\n';
     }
