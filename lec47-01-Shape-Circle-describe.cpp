@@ -57,7 +57,7 @@ class Rectangle : public Shape {
 int main () {
     const Circle c(1.0);
     const Rectangle r(2.0, 3.0);
-    std::cout << c.area() << '\n';    
-    std::cout << r.area() << '\n';
+    std::cout << c.area() << ' '
+        << r.area() << '\n';
     return (0);
 }
