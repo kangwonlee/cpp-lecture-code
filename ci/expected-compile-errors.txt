@@ -9,3 +9,15 @@ lec45-04-Animal-Dog-age-protected.cpp
 lec45-04-Animal-Dog-protected.cpp
 lec46-02-Animal-Dog-age-protected.cpp
 lec46-03-Animal-Dog.cpp
+# Slide programs that do not compile on their own:
+# "will this compile?" quiz items (the answer is no)
+lec16-p-s05.cpp
+lec16-p-s07.cpp
+lec17-p-s07.cpp
+lec28-p-s07.cpp
+# a blank left on the slide on purpose
+lec17-s11.cpp
+lec18-s05.cpp
+lec23-p-extra-s04a.cpp
+# uses the Logger class from an earlier scene
+lec38-s04.cpp

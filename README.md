@@ -50,3 +50,7 @@ GitHub 에 올릴 때마다 Linux `g++` 가 모든 `.cpp` 파일을 하나씩 �
 ([`ci/compile-all.sh`](ci/compile-all.sh)). 위 목록의 파일은 오류가 나야 하고,
 나머지 파일은 모두 컴파일되어야 통과합니다. 프로그램을 실행하지는 않습니다
 (입력을 기다리는 예제가 많기 때문입니다).
+
+`lecNN-sMM.cpp` 처럼 이름에 `-sMM` 이 있는 파일은 NN강 영상 MM번 장면의 슬라이드에서 꺼낸 코드입니다.
+이 중 `main` 이 있는 파일은 슬라이드에 없는 `#include` (`iostream`, `iomanip`, `string`, `vector`, `cmath`)
+를 CI 가 붙여서 컴파일하고, `main` 이 없는 조각은 컴파일하지 않습니다.
